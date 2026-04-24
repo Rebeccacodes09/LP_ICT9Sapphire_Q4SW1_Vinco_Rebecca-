@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q4 Seatwork 1</title>
+
+    <style>
+body{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    margin-top: 80px;
+    background-color: rgb(99, 186, 241);
+}
+form{
+    background-color: rgb(135, 137, 255);
+    padding: 20px;
+    width: 300px;
+    margin: auto;
+    border: 1px solid #ccc
+}
+    input{
+        padding: 6px;
+        width: 80%;
+        margin-bottom: 10px;
+    }
+    button{
+        padding: 8px 15px;
+        background-color: rgb(144, 205, 238);
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    output{
+        margin-top: 15px;
+        text-align:left; 
+    }
+
+
+    
+    </style>
+
+</head>
+<body>
+
+    
+    <form onsubmit="authenticate()">
+
+        <h2>Authentication Login</h2>
+
+        <label>Username:</label>
+        <input type="text" id="uname" placeholder="Enter Username" required>
+        <br>
+        <br>
+
+         <label>Password:</label>
+        <input type="text" id="upass" placeholder="Enter Password" required>
+        <br>
+        <br>
+        
+
+        <input type="checkbox" id="stay" name="log" value="stay logged">
+        <label for="stay">Stayloggedin?</label>
+        <br>
+        <br>
+
+        <input type="submit" value="Login">
+          <input type="submit" value="Cancel">
+
+          <h5>Forgot password? / username?</h5>
+
+
+    </form>
+
+    <script>
+
+    function authenticate(){
+
+    var sapphire1 = document.getElementById('uname').value;
+
+    if( sapphire1 === 'Lil Blicky'){
+        alert("Welcome" + sapphire1 + "!");
+    }else{
+        alert("Incorrect username/password");
+
+    }
+
+    var sapphire2 = document.getElementById('upass').value;
+
+    if( sapphire2 === 'LilSaps2526'){
+        alert("Password is" + sapphire2 + "!");
+    }else{
+        alert("Incorrect username/password");
+
+    }
+
+}    
+
+    </script>
+
+</body>
+</html>
